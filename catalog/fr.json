@@ -613,16 +613,16 @@
   "channel": "Nota Bene",
   "level": "C1"
 },
-{
-  "youtubeId": "nq361IRxpxc",
-  "title": "Comment l’IA RÉVOLUTIONNE la RECHERCHE en MATHÉMATIQUES",
-  "channel": "France Culture",
+    {
+  "youtubeId": "xCWWXWLz53c",
+  "title": "Compréhension orale avancée : je parle français sans pause comme les natifs",
+  "channel": "French Avenue",
   "level": "C1"
 },
 {
-  "youtubeId": "uOhX6H36ucI",
-  "title": "Pourquoi la SCIENCE est ATTAQUÉE",
-  "channel": "France Culture",
+  "youtubeId": "wRcGWci1bas",
+  "title": "Comprenez-vous ces 10 phrases en français (Niveau C1)",
+  "channel": "Speak French With Fun",
   "level": "C1"
 },
 {
@@ -692,18 +692,6 @@
   "level": "C2"
 },
 {
-  "youtubeId": "sD-eYTd2fpE",
-  "title": "Terre, les forces du vivant | Documentaire",
-  "channel": "ARTE",
-  "level": "C2"
-},
-{
-  "youtubeId": "j0LCwof-nPE",
-  "title": "L'histoire secrète du carbone | Documentaire",
-  "channel": "ARTE",
-  "level": "C2"
-},
-{
   "youtubeId": "-XFxtyTsHyY",
   "title": "On a découvert d’autres Humains",
   "channel": "Balade Mentale",
@@ -713,12 +701,6 @@
   "youtubeId": "PUxgpy81Cnc",
   "title": "Généalogie des grands modèles de langage",
   "channel": "Monsieur Phi",
-  "level": "C2"
-},
-{
-  "youtubeId": "g4shcF9euJU",
-  "title": "Le libéralisme rend-il libre ? | Les idées larges",
-  "channel": "ARTE",
   "level": "C2"
 },
 {
@@ -757,10 +739,28 @@
   "channel": "Cyrus North",
   "level": "C2"
 },
+    {
+  "youtubeId": "93ImJNHvyUU",
+  "title": "D'où viennent les humains qui peuplent la France ?",
+  "channel": "France Culture",
+  "level": "C2"
+},
 {
-  "youtubeId": "Mrt6u0-WNhk",
-  "title": "Avatars du vide",
-  "channel": "ARTE",
+  "youtubeId": "JIDj3GDgY9c",
+  "title": "L’Incendie du Normandie : La Vérité Cachée du Paquebot Français",
+  "channel": "World View - History (Notre Histoire)",
+  "level": "C2"
+},
+{
+  "youtubeId": "cM1Vo53N6As",
+  "title": "Learn French in 2026 C2 #0 \"Bienvenue en C2\" (C2 level - proficiency) (fr/en sub)",
+  "channel": "French Comprehensible Input",
+  "level": "C2"
+},
+    {
+  "youtubeId": "pltsSne06_8",
+  "title": "VOYAGE (53) FRENCH | Easy | Fast | Listen and Practice | Niveau#6",
+  "channel": "Français avec le coq",
   "level": "C2"
 }
   ]
