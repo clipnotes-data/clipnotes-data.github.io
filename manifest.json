@@ -10,6 +10,11 @@
     "clientName": "ANDROID",
     "clientVersion": "20.10.38",
     "apiKey": "AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8",
-    "webEnabled": true
+    "webEnabled": true,
+    "mode": "auto",
+    "relays": [
+      { "url": "https://shadowly.albydym943.workers.dev", "enabled": true }
+    ],
+    "relayKey": "aB3dE8fG1hJ9kL2mN7pQ4rS6tV0wX5yZ"
   }
 }
