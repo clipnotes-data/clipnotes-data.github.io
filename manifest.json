@@ -5,6 +5,7 @@
   "packFile": "pack.json",
   "packSha256": "5e635163a3911996c8a1bca295dcd8ddc72379cea7c0c511455f03498a328257",
   "removed": [],
+  "appUpdate": { "enabled": true, "latestVersionCode": 999, "force": false },
   "subtitleFetch": {
     "enabled": true,
     "clientName": "ANDROID",
