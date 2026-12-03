@@ -18,5 +18,24 @@
     ],
     "relayKey": "aB3dE8fG1hJ9kL2mN7pQ4rS6tV0wX5yZ",
     "testPanel": true
+  },
+  "notification": {
+    "enabled": true,
+    "id": "test1",
+    "delayMinutes": 1,
+    "title": {
+      "en": "Ready to practice?",
+      "ar": "هل أنت جاهز للتدرّب؟",
+      "de": "Bereit zum Üben?",
+      "fr": "Prêt à pratiquer ?",
+      "es": "¿Listo para practicar?"
+    },
+    "body": {
+      "en": "Pick up where you left off.",
+      "ar": "أكمل من حيث توقفت.",
+      "de": "Mach da weiter, wo du aufgehört hast.",
+      "fr": "Reprends là où tu t'es arrêté.",
+      "es": "Continúa donde lo dejaste."
+    }
   }
 }
