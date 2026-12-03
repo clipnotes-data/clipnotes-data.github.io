@@ -16,6 +16,7 @@
     "relays": [
       { "url": "https://shadowly.albydym943.workers.dev", "enabled": true }
     ],
-    "relayKey": "aB3dE8fG1hJ9kL2mN7pQ4rS6tV0wX5yZ"
+    "relayKey": "aB3dE8fG1hJ9kL2mN7pQ4rS6tV0wX5yZ",
+    "testPanel": true
   }
 }
