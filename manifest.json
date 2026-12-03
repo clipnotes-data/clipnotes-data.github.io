@@ -5,7 +5,12 @@
   "packFile": "pack.json",
   "packSha256": "5e635163a3911996c8a1bca295dcd8ddc72379cea7c0c511455f03498a328257",
   "removed": [],
-  "appUpdate": { "enabled": true, "latestVersionCode": 999, "force": false },
+  "appUpdate": {
+    "enabled": true,
+    "latestVersionCode": 999,
+    "force": false,
+    "playUrl": "https://play.google.com/store/apps/details?id=io.shadowly.app"
+  },
   "subtitleFetch": {
     "enabled": true,
     "clientName": "ANDROID",
@@ -20,7 +25,7 @@
     "testPanel": true
   },
   "notification": {
-    "enabled": true,
+    "enabled": false,
     "id": "test1",
     "delayMinutes": 1,
     "title": {
