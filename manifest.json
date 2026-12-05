@@ -6,8 +6,8 @@
   "packSha256": "5e635163a3911996c8a1bca295dcd8ddc72379cea7c0c511455f03498a328257",
   "removed": [],
   "appUpdate": {
-    "enabled": true,
-    "latestVersionCode": 999,
+    "enabled": false,
+    "latestVersionCode": 3,
     "force": false,
     "playUrl": "https://play.google.com/store/apps/details?id=io.shadowly.app"
   },
@@ -22,7 +22,7 @@
       { "url": "https://shadowly.albydym943.workers.dev", "enabled": true }
     ],
     "relayKey": "aB3dE8fG1hJ9kL2mN7pQ4rS6tV0wX5yZ",
-    "testPanel": true
+    "testPanel": false
   },
   "notification": {
     "enabled": false,
